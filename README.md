@@ -1,35 +1,43 @@
 
-<!-- =====================================================
+<!-- =========================================================
      ELIAS ARAYA | PROFESSIONAL GITHUB PROFILE
      Repository: Elias-Btech/Elias-Btech
-====================================================== -->
+========================================================== -->
 
 <div align="center">
 
-<!-- PROFILE BANNER -->
-<img src="assets/github-banner.png" width="100%" alt="Elias Araya - Junior Full-Stack Developer" />
+<!-- PROFESSIONAL HEADER -->
 
-<br/>
+<img
+src="https://capsule-render.vercel.app/api?type=waving&color=0:05070D,40:101C38,75:123D78,100:0875E1&height=220&section=header&text=ELIAS%20ARAYA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=COMPUTER%20SCIENCE%20%7C%20JUNIOR%20FULL-STACK%20DEVELOPER&descSize=15&descAlignY=60"
+width="100%"
+alt="Elias Araya - Junior Full-Stack Developer"
+/>
 
 <h3>Engineering ideas into practical digital solutions.</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Junior+Full-Stack+Developer;Building+Modern+Web+Applications;Exploring+AI+%26+Machine+Learning;Software+Engineering;Always+Learning.+Always+Building." />
+<img
+src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Junior+Full-Stack+Developer;Building+Modern+Web+Applications;Exploring+AI+%26+Machine+Learning;Software+Engineering;Always+Learning.+Always+Building."
+alt="Developer introduction"
+/>
 
 <br/><br/>
 
 <a href="https://github.com/Elias-Btech">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+
 <a href="https://www.linkedin.com/in/elias-araya-cs">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+
 <a href="mailto:eliasaraya142@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Elias-Btech&label=PROFILE+VIEWS&color=1F6FEB&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=Elias-Btech&label=PROFILE+VIEWS&color=1F6FEB&style=flat-square" alt="Profile views"/>
 
 </div>
 
@@ -57,19 +65,19 @@ I enjoy transforming ideas into functional applications, exploring emerging tech
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,php,java,c,cpp" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,php,java,c,cpp" alt="Programming languages"/>
 
 ### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" alt="Frontend technologies"/>
 
 ### Backend & Databases
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mysql" alt="Backend and databases"/>
 
 ### Mobile & Development Tools
 
-<img src="https://skillicons.dev/icons?i=androidstudio,git,github,vscode,linux" />
+<img src="https://skillicons.dev/icons?i=androidstudio,git,github,vscode,linux" alt="Development tools"/>
 
 </div>
 
@@ -77,7 +85,7 @@ I enjoy transforming ideas into functional applications, exploring emerging tech
 
 ## 🚀 Featured Projects
 
-A selection of projects demonstrating my interests in software engineering, web development, AI, mobile applications, and embedded systems.
+A selection of my work across web development, artificial intelligence, mobile applications, and software engineering.
 
 ### 01. 📦 StockWise Pro
 
@@ -87,7 +95,7 @@ A web-based inventory solution for managing products, suppliers, stock movements
 
 `PHP` `MySQL` `JavaScript`
 
-[View Repository →](https://github.com/Elias-Btech/inventory-management-system)
+🔗 [Explore Repository](https://github.com/Elias-Btech/inventory-management-system)
 
 ---
 
@@ -99,7 +107,7 @@ A business application for organizing customer information, managing leads, and 
 
 `PHP` `MySQL` `Tailwind CSS` `Chart.js`
 
-[View Repository →](https://github.com/Elias-Btech/Future_FS_02)
+🔗 [Explore Repository](https://github.com/Elias-Btech/Future_FS_02)
 
 ---
 
@@ -111,7 +119,7 @@ An AI-powered application designed to help educators generate educational assess
 
 `TypeScript` `AI`
 
-[View Repository →](https://github.com/Elias-Btech/ai-assessment-creator)
+🔗 [Explore Repository](https://github.com/Elias-Btech/ai-assessment-creator)
 
 ---
 
@@ -123,7 +131,7 @@ An Android application for organizing notes and field information with offline-f
 
 `Java` `Android` `Room Database`
 
-[View Repository →](https://github.com/Elias-Btech/PocketKnowledgeHub)
+🔗 [Explore Repository](https://github.com/Elias-Btech/PocketKnowledgeHub)
 
 ---
 
@@ -135,7 +143,7 @@ A web-based management application designed for gym operations and administrativ
 
 `PHP` `MySQL`
 
-[View Repository →](https://github.com/Elias-Btech/Future_FS_03)
+🔗 [Explore Repository](https://github.com/Elias-Btech/Future_FS_03)
 
 ---
 
@@ -147,7 +155,7 @@ A task-routing demonstration exploring structured workflows and human-in-the-loo
 
 `Next.js` `TypeScript`
 
-[View Repository →](https://github.com/Elias-Btech/relay-ops-console)
+🔗 [Explore Repository](https://github.com/Elias-Btech/relay-ops-console)
 
 ---
 
@@ -164,7 +172,7 @@ Population growth modeling and algorithm comparison.
 
 [View Repository](https://github.com/Elias-Btech/population_growth)
 
-<br/>
+---
 
 **💼 Investment Portfolio Optimizer**
 
@@ -174,7 +182,7 @@ Investment optimization using budget constraints.
 
 [View Repository](https://github.com/Elias-Btech/knapsack-investment)
 
-<br/>
+---
 
 **💡 LED Priority Control**
 
@@ -184,7 +192,7 @@ Real-time LED task scheduling using FreeRTOS.
 
 [View Repository](https://github.com/Elias-Btech/ATmega32_FreeRTOS_LED)
 
-<br/>
+---
 
 **🌡️ Mitad Temperature Controller**
 
@@ -192,7 +200,7 @@ Automated temperature regulation for an Injera Mitad.
 
 `Proteus` `Embedded Systems`
 
-<br/>
+---
 
 **🌐 Personal Portfolio Website**
 
@@ -210,29 +218,33 @@ A personal portfolio website showcasing development projects.
 
 <div align="center">
 
-### GitHub Statistics
+### 🔥 Contribution Streak
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Elias-Btech&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Elias-Btech&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
-
-<br/><br/>
-
-### Contribution Streak
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Elias-Btech&theme=github-dark-blue&hide_border=true" />
+<img
+src="https://streak-stats.demolab.com?user=Elias-Btech&theme=github-dark-blue&hide_border=true"
+width="75%"
+alt="GitHub contribution streak"
+/>
 
 <br/><br/>
 
-### Contribution Activity
+### 📅 Contribution Calendar
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Elias-Btech&theme=github-compact&hide_border=true&area=true" />
+<img
+src="https://ghchart.rshah.org/58A6FF/Elias-Btech"
+width="95%"
+alt="GitHub contribution calendar"
+/>
 
 <br/><br/>
 
-### Contribution Calendar
+### 💻 Contribution Activity
 
-<img width="95%" src="https://ghchart.rshah.org/58A6FF/Elias-Btech" />
+<img
+src="https://github-readme-activity-graph.vercel.app/graph?username=Elias-Btech&theme=github-compact&hide_border=true&area=true"
+width="95%"
+alt="GitHub contribution activity graph"
+/>
 
 </div>
 
@@ -275,21 +287,25 @@ I'm interested in collaborating with developers, exploring innovative ideas, and
 <div align="center">
 
 <a href="mailto:eliasaraya142@gmail.com">
-<img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/>
 </a>
 
 <a href="https://www.linkedin.com/in/elias-araya-cs">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="https://github.com/Elias-Btech">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <br/><br/>
 
 ### "Think. Build. Improve. Repeat."
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172B4D,100:1F6FEB&height=130&section=footer" />
+<img
+src="https://capsule-render.vercel.app/api?type=waving&color=0:05070D,40:101C38,75:123D78,100:0875E1&height=130&section=footer"
+width="100%"
+alt="Footer"
+/>
 
 </div>
