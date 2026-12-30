@@ -6,19 +6,34 @@
 
 <div align="center">
 
-<h1><font face="Times New Roman">ELIAS ARAYA</font></h1>
+<!-- MAIN PROFILE HEADING -->
 
-<h3><font face="Times New Roman">COMPUTER SCIENCE | JUNIOR FULL-STACK DEVELOPER</font></h3>
+<h1>
+  <font face="Times New Roman">ELIAS ARAYA</font>
+</h1>
+
+<h3>
+  <font face="Times New Roman">
+    COMPUTER SCIENCE | JUNIOR FULL-STACK DEVELOPER
+  </font>
+</h3>
 
 <p>
-<font face="Times New Roman">
-Engineering ideas into practical digital solutions.
-</font>
+  <font face="Times New Roman">
+    Engineering ideas into practical digital solutions.
+  </font>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Junior+Full-Stack+Developer;Building+Modern+Web+Applications;Exploring+AI+%26+Machine+Learning;Software+Engineering;Always+Learning.+Always+Building." alt="Developer introduction"/>
+<!-- ANIMATED MOVING HEADING -->
 
-<br/><br/>
+<img
+src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=750&height=60&lines=Junior+Full-Stack+Developer;Building+Modern+Web+Applications;PHP+%7C+JavaScript+%7C+React+%7C+Next.js;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Software"
+alt="Animated developer introduction"
+/>
+
+<br/>
+
+<!-- SOCIAL LINKS -->
 
 <a href="https://github.com/Elias-Btech">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
@@ -66,25 +81,25 @@ I enjoy transforming ideas into functional applications, exploring emerging tech
 
 <div align="center">
 
-<h3>Programming Languages</h3>
+### Programming Languages
 
 <img src="https://skillicons.dev/icons?i=python,js,ts,php,java,c,cpp" alt="Programming languages"/>
 
 <br/><br/>
 
-<h3>Frontend Development</h3>
+### Frontend Development
 
 <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" alt="Frontend technologies"/>
 
 <br/><br/>
 
-<h3>Backend & Databases</h3>
+### Backend & Databases
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql" alt="Backend technologies"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mysql" alt="Backend and databases"/>
 
 <br/><br/>
 
-<h3>Mobile & Development Tools</h3>
+### Mobile & Development Tools
 
 <img src="https://skillicons.dev/icons?i=androidstudio,git,github,vscode,linux" alt="Development tools"/>
 
@@ -96,7 +111,7 @@ I enjoy transforming ideas into functional applications, exploring emerging tech
 
 <font face="Times New Roman">
 
-A selection of projects demonstrating my interests in software engineering, web development, AI, mobile applications, and embedded systems.
+A selection of my engineering work across web development, artificial intelligence, mobile applications, and embedded systems.
 
 </font>
 
@@ -108,7 +123,7 @@ A web-based solution for managing products, suppliers, stock movements, and low-
 
 `PHP` `MySQL` `JavaScript`
 
-[Explore Project →](https://github.com/Elias-Btech/inventory-management-system)
+[<strong>Explore Project →</strong>](https://github.com/Elias-Btech/inventory-management-system)
 
 ---
 
@@ -120,7 +135,7 @@ A business application for organizing customer information, managing leads, and 
 
 `PHP` `MySQL` `Tailwind CSS` `Chart.js`
 
-[Explore Project →](https://github.com/Elias-Btech/Future_FS_02)
+[<strong>Explore Project →</strong>](https://github.com/Elias-Btech/Future_FS_02)
 
 ---
 
@@ -132,7 +147,7 @@ An AI-powered application designed to help educators generate educational assess
 
 `TypeScript` `AI`
 
-[Explore Project →](https://github.com/Elias-Btech/ai-assessment-creator)
+[<strong>Explore Project →</strong>](https://github.com/Elias-Btech/ai-assessment-creator)
 
 ---
 
@@ -144,7 +159,7 @@ An Android application for organizing notes and field information with offline-f
 
 `Java` `Android` `Room Database`
 
-[Explore Project →](https://github.com/Elias-Btech/PocketKnowledgeHub)
+[<strong>Explore Project →</strong>](https://github.com/Elias-Btech/PocketKnowledgeHub)
 
 ---
 
@@ -156,7 +171,7 @@ A web-based management application designed for gym operations and administrativ
 
 `PHP` `MySQL`
 
-[Explore Project →](https://github.com/Elias-Btech/Future_FS_03)
+[<strong>Explore Project →</strong>](https://github.com/Elias-Btech/Future_FS_03)
 
 ---
 
@@ -168,7 +183,7 @@ A task-routing demonstration exploring structured workflows and human-in-the-loo
 
 `Next.js` `TypeScript`
 
-[Explore Project →](https://github.com/Elias-Btech/relay-ops-console)
+[<strong>Explore Project →</strong>](https://github.com/Elias-Btech/relay-ops-console)
 
 ---
 
@@ -256,7 +271,7 @@ alt="GitHub contribution calendar"
 <img
 src="https://github-readme-activity-graph.vercel.app/graph?username=Elias-Btech&theme=github-compact&hide_border=true&area=true"
 width="95%"
-alt="GitHub contribution activity"
+alt="GitHub contribution activity graph"
 />
 
 </div>
@@ -322,6 +337,10 @@ Software Development Internships · Open-Source Collaboration · Full-Stack Oppo
 
 <h3><font face="Times New Roman"><i>"Think. Build. Improve. Repeat."</i></font></h3>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070D,40:101C38,75:123D78,100:0875E1&height=130&section=footer" width="100%" alt="Profile footer"/>
+<img
+src="https://capsule-render.vercel.app/api?type=waving&color=0:05070D,40:101C38,75:123D78,100:0875E1&height=130&section=footer"
+width="100%"
+alt="Profile footer"
+/>
 
 </div>
