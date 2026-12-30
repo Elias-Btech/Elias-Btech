@@ -1,15 +1,18 @@
 
-<!-- ELIAS ARAYA | GITHUB PROFILE -->
+<!-- =================================================
+     ELIAS ARAYA | PROFESSIONAL GITHUB PROFILE
+     Repository: Elias-Btech/Elias-Btech
+================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=200&section=header&text=ELIAS%20ARAYA&fontSize=55&fontColor=E6EDF3&fontAlignY=38&desc=COMPUTER%20SCIENCE%20%7C%20FULL-STACK%20DEVELOPER&descAlignY=60&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:172B4D,100:1F6FEB&height=210&section=header&text=ELIAS%20ARAYA&fontSize=58&fontColor=F0F6FC&fontAlignY=38&desc=COMPUTER%20SCIENCE%20%7C%20JUNIOR%20FULL-STACK%20DEVELOPER&descAlignY=60&descSize=16" />
 
-<h3>Building technology that solves real-world problems.</h3>
+<h3>Engineering ideas into practical digital solutions.</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Development;Artificial+Intelligence+%26+Machine+Learning;Software+Engineering;Embedded+Systems+%26+IoT;Learning.+Building.+Innovating" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Junior+Full-Stack+Developer;Building+Modern+Web+Applications;Exploring+AI+%26+Machine+Learning;Software+Engineering+%26+Embedded+Systems;Always+Learning.+Always+Building." />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Elias-Btech">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -21,128 +24,122 @@
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Elias-Btech&label=PROFILE+VIEWS&color=1F6FEB&style=flat-square" />
+
 </div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm **Elias Araya**, a Computer Science student and developer passionate about building practical, reliable, and meaningful software solutions.
+Hi, I'm **Elias Araya**, a Computer Science student and Junior Full-Stack Developer passionate about building useful, reliable, and user-friendly software.
 
-I enjoy transforming ideas into functional applications, exploring emerging technologies, and solving real-world problems through software engineering.
+I enjoy working across the software development lifecycle, from designing interfaces and developing backend logic to integrating databases and solving real-world problems.
 
-- 🌐 **Web Development:** Responsive websites and full-stack applications.
-- 🤖 **Artificial Intelligence:** Machine learning and predictive modeling.
-- 📱 **Mobile Development:** Android application development with Java.
-- ⚙️ **Embedded Systems:** Microcontrollers and real-time systems.
-- 🗄️ **Backend Engineering:** Database-driven applications and server-side development.
+### What I Do
 
-> Build with purpose. Engineer with precision. Keep learning.
+- 🌐 **Web Development** — Building responsive and dynamic web applications.
+- ⚙️ **Backend Development** — Developing server-side applications and database systems.
+- 🤖 **Artificial Intelligence** — Exploring machine learning and intelligent applications.
+- 📱 **Mobile Development** — Building Android applications using Java.
+- 🔌 **Embedded Systems** — Exploring microcontrollers and real-time applications.
+
+### My Development Mindset
+
+> I believe good software is not just about writing code. It is about understanding problems, designing solutions, and creating technology that makes a difference.
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A selection of my development work across web applications, artificial intelligence, mobile development, and software engineering.
 
-### 📦 StockWise Pro
-
+### 01. 📦 StockWise Pro
 **Inventory Management System**
 
-A web-based solution for managing products, suppliers, stock movements, and inventory alerts.
+A web-based inventory solution designed to manage products, suppliers, stock movements, and low-stock notifications.
 
-`PHP` `MySQL` `JavaScript`
+**Tech:** `PHP` `MySQL` `JavaScript`
 
-[View Project →](https://github.com/Elias-Btech/inventory-management-system)
+🔗 [Explore Project](https://github.com/Elias-Btech/inventory-management-system)
 
-</td>
-<td width="50%" valign="top">
+---
 
-### 🤝 CRM Pulse
+### 02. 🤝 CRM Pulse
+**Customer Relationship Management System**
 
-**Customer Relationship Management**
+A business-focused application for organizing customer information, managing leads, and improving customer relationship workflows.
 
-A business application for organizing customer information, managing leads, and improving workflows.
+**Tech:** `PHP` `MySQL` `Tailwind CSS` `Chart.js`
 
-`PHP` `MySQL` `Tailwind CSS` `Chart.js`
+🔗 [Explore Project](https://github.com/Elias-Btech/Future_FS_02)
 
-[View Project →](https://github.com/Elias-Btech/Future_FS_02)
+---
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### 03. 🧠 VedaAI Assessment Creator
+**AI-Powered Education Application**
 
-### 🧠 VedaAI Assessment Creator
+An AI-powered education project designed to assist educators in creating assessments.
 
-**AI-Powered Education Tool**
+**Tech:** `TypeScript` `AI`
 
-An AI-powered application designed to help educators generate educational assessments.
+🔗 [Explore Project](https://github.com/Elias-Btech/ai-assessment-creator)
 
-`TypeScript` `AI`
+---
 
-[View Project →](https://github.com/Elias-Btech/ai-assessment-creator)
-
-</td>
-<td width="50%" valign="top">
-
-### 📱 Pocket Knowledge Hub
-
+### 04. 📱 Pocket Knowledge Hub
 **Offline-First Android Application**
 
-A mobile application for organizing notes and field information with offline-first functionality.
+An Android application for organizing notes and field information with offline-first functionality.
 
-`Java` `Android` `Room`
+**Tech:** `Java` `Android` `Room Database`
 
-[View Project →](https://github.com/Elias-Btech/PocketKnowledgeHub)
+🔗 [Explore Project](https://github.com/Elias-Btech/PocketKnowledgeHub)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
-### 🏋️ Iron House Gym
-
+### 05. 🏋️ Iron House Gym
 **Gym Management System**
 
-A web-based management application designed for gym operations and administrative workflows.
+A web-based management application developed for gym operations and administrative workflows.
 
-`PHP` `MySQL`
+**Tech:** `PHP` `MySQL`
 
-[View Project →](https://github.com/Elias-Btech/Future_FS_03)
+🔗 [Explore Project](https://github.com/Elias-Btech/Future_FS_03)
 
-</td>
-<td width="50%" valign="top">
+---
 
-### ⚙️ Relay Ops
-
+### 06. ⚙️ Relay Ops
 **Task Routing & Human Review**
 
 A task-routing demonstration exploring structured workflows and human-in-the-loop review.
 
-`Next.js` `TypeScript`
+**Tech:** `Next.js` `TypeScript`
 
-[View Project →](https://github.com/Elias-Btech/relay-ops-console)
-
-</td>
-</tr>
-</table>
-
-### 🔬 Other Engineering Projects
-
-| Project | Description | Technologies |
-|:---|:---|:---|
-| [Population Growth Prediction](https://github.com/Elias-Btech/population_growth) | Population growth modeling | Python |
-| [Investment Portfolio Optimizer](https://github.com/Elias-Btech/knapsack-investment) | Investment optimization | Python |
-| [LED Priority Control](https://github.com/Elias-Btech/ATmega32_FreeRTOS_LED) | Real-time task scheduling | C · FreeRTOS · ATmega32 |
-| Mitad Temperature Controller | Automated temperature regulation | Proteus |
-| [Portfolio Website](https://github.com/Elias-Btech/Future_FS_01) | Personal portfolio website | PHP · JavaScript · CSS |
+🔗 [Explore Project](https://github.com/Elias-Btech/relay-ops-console)
 
 ---
 
-## 🛠️ Technology Stack
+<details>
+<summary><b>🔬 Explore More Engineering Projects</b></summary>
+
+<br/>
+
+| Project | Description | Technology |
+|:---|:---|:---|
+| [Population Growth Prediction](https://github.com/Elias-Btech/population_growth) | Population growth modeling | Python |
+| [Investment Portfolio Optimizer](https://github.com/Elias-Btech/knapsack-investment) | Investment optimization | Python |
+| [LED Priority Control](https://github.com/Elias-Btech/ATmega32_FreeRTOS_LED) | Real-time priority scheduling | C, FreeRTOS, ATmega32 |
+| Mitad Temperature Controller | Automated temperature regulation | Proteus |
+| [Portfolio Website](https://github.com/Elias-Btech/Future_FS_01) | Personal portfolio website | PHP, JavaScript, CSS |
+
+</details>
+
+---
+
+## 🛠️ Tech Stack & Tools
 
 <div align="center">
 
@@ -156,7 +153,7 @@ A task-routing demonstration exploring structured workflows and human-in-the-loo
 
 ### Backend & Databases
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql" />
+<img src="https://skillicons.dev/icons?i=php,nodejs,express,mysql" />
 
 ### Mobile & Development Tools
 
@@ -170,54 +167,86 @@ A task-routing demonstration exploring structured workflows and human-in-the-loo
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Elias-Btech&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+### GitHub Statistics
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Elias-Btech&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Elias-Btech&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Elias-Btech&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+
+<br/><br/>
+
+### Contribution Streak
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Elias-Btech&theme=github-dark-blue&hide_border=true" />
+
+<br/><br/>
+
+### Contribution Activity
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Elias-Btech&theme=github-compact&hide_border=true&area=true" />
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Elias-Btech&theme=github-dark-blue&hide_border=true" />
+### Contribution Overview
+
+<img width="95%" src="https://ghchart.rshah.org/58A6FF/Elias-Btech" />
 
 </div>
 
 ---
 
-## 🌱 Currently Exploring
+## 🎯 Currently Working On
 
-- Advanced full-stack application development.
-- Node.js and Express.js.
-- Machine learning and practical AI applications.
-- Modern software architecture and system design.
-- Secure and scalable software engineering.
+- Building modern full-stack web applications.
+- Improving backend development and API integration skills.
+- Exploring Node.js and Express.js.
+- Learning practical machine learning and AI development.
+- Strengthening software architecture and database design.
 
 ---
 
-## 🤝 Let's Connect
+## 💡 Beyond Coding
 
-I'm interested in collaborating with developers, exploring innovative ideas, and contributing to meaningful technology projects.
+I am continuously interested in:
 
-**Open to:**
+- Open-source software and developer communities.
+- Technology innovation and entrepreneurship.
+- Artificial intelligence and emerging technologies.
+- Collaborative software engineering.
+- Learning through practical projects.
+
+---
+
+## 🤝 Let's Build Something Together
+
+I'm open to connecting with developers, collaborating on meaningful projects, and exploring opportunities where I can learn, contribute, and grow.
+
+**Interested in:**
 
 - Software development internships.
-- Open-source collaboration.
-- Full-stack development opportunities.
+- Open-source contributions.
+- Full-stack development collaborations.
 - AI and technology projects.
-- International and remote opportunities.
+- Global and remote opportunities.
 
 <div align="center">
 
 <a href="mailto:eliasaraya142@gmail.com">
-<img src="https://img.shields.io/badge/Contact%20Me-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/elias-araya-cs">
-<img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/Elias-Btech">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
 
-### "Great software starts with curiosity and grows through consistency."
+### "Think. Build. Improve. Repeat."
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172B4D,100:1F6FEB&height=130&section=footer" />
 
 </div>
